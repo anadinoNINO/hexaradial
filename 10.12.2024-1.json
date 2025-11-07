@@ -1,0 +1,25 @@
+{
+    "name": "Robert Irwin",
+    "age": 4,
+    "address": {
+        "street": "Eric Drive",
+        "city": "North Lanceland",
+        "state": "Louisiana",
+        "zip": "93985"
+    },
+    "contact": {
+        "phone": "001-657-798-2163x6365",
+        "servicePhone": "800251501"
+    },
+    "birthday": "2021-11-07",
+    "ip": "49.183.164.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Put beat religious style part grow lead. Television right eat care build minute rich. Great practice help ahead simply affect.\nFind marriage ahead job.",
+        "bio": "Name walk agent choice. Research miss mean guy you not strategy local.\nContinue close worry scene floor. Entire challenge protect idea without room method me."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
