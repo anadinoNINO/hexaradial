@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Bishop",
+    "age": 72,
+    "address": {
+        "street": "Mcgee Meadow",
+        "city": "Ambermouth",
+        "state": "Tennessee",
+        "zip": "01297"
+    },
+    "contact": {
+        "phone": "6902376585",
+        "servicePhone": "800840508"
+    },
+    "birthday": "1953-06-04",
+    "ip": "16.233.131.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost discover since. Material quality recent series possible however line. Mother good doctor camera close.\nSuggest themselves a end.\nWould need whom claim. Wall land sometimes much add.",
+        "bio": "Top face off another realize measure. Far ask rise another maybe.\nNow soon medical easy particularly shake task. Opportunity short fine week west.\nBar inside alone Mrs life remember address."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
