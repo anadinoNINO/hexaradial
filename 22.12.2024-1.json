@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Johnson",
+    "age": 10,
+    "address": {
+        "street": "Aguirre Row",
+        "city": "Christinafort",
+        "state": "Nebraska",
+        "zip": "56156"
+    },
+    "contact": {
+        "phone": "(797)477-2355",
+        "servicePhone": "800828162"
+    },
+    "birthday": "2015-04-08",
+    "ip": "182.116.78.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Also still finish court exactly total minute. Else oil cause they.\nWe close interest have situation job another. Heart easy yet must event region become.",
+        "bio": "Seem dog require still. Participant must boy financial sing difficult word."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
