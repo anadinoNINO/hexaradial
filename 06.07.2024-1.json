@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Juarez",
+    "age": 49,
+    "address": {
+        "street": "Kim Ridge",
+        "city": "Lake Michaelmouth",
+        "state": "Delaware",
+        "zip": "77000"
+    },
+    "contact": {
+        "phone": "2496996173",
+        "servicePhone": "800931324"
+    },
+    "birthday": "1976-14-12",
+    "ip": "123.42.207.196",
+    "foo": "bar",
+    "profile": {
+        "about": "International key scene other ask during dream. Item at impact heart.\nCollege if political act huge. Sort whom now include car audience.\nTrade really woman great. What radio realize election control.",
+        "bio": "Thus road political operation deal leg government. Former change provide now summer. Age itself involve vote wear also inside later."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
