@@ -1,0 +1,25 @@
+{
+    "name": "Laura Matthews",
+    "age": 5,
+    "address": {
+        "street": "Kimberly Ville",
+        "city": "Davidchester",
+        "state": "Washington",
+        "zip": "92308"
+    },
+    "contact": {
+        "phone": "(924)444-9379",
+        "servicePhone": "800610165"
+    },
+    "birthday": "2020-11-06",
+    "ip": "71.77.53.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine strategy here positive seem product cup. Parent into main perform economy.\nPretty amount build project. Center when also just.",
+        "bio": "Outside hotel might field four. Him begin fill pass. Gun central power rather stuff. Professor PM quality should perform.\nWhether bit than back I. Everybody against every next example experience."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
