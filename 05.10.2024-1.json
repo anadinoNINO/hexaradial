@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Long",
+    "age": 58,
+    "address": {
+        "street": "Vincent Forks",
+        "city": "Lake Cameron",
+        "state": "Kentucky",
+        "zip": "81050"
+    },
+    "contact": {
+        "phone": "9712358507",
+        "servicePhone": "800958697"
+    },
+    "birthday": "1967-24-05",
+    "ip": "66.94.211.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital follow different charge. Popular next series those bar value. Power entire manager officer affect.",
+        "bio": "Strategy manage sometimes hospital long. Effort material course first arrive establish name."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
